@@ -1,0 +1,11 @@
+configuration {
+	modes: "drun, run, window";
+	font: "Geist Mono Nerd Font";
+	location: southeast;
+	anchor: northeast;
+
+//scrollbar off
+//mainbox sidbar off
+//mainbox message off(n sei o que é ainda)
+// mainbox listview (lista lado a lado dadireita pra esquerda, diminuindo a transparenica depois de cada elemnto)
+}
